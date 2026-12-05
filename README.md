@@ -26,9 +26,4 @@ python3 main.py
 Writes `entry.png` (1024x1024, PNG) to `$MAKEFUN_OUTPUT_DIR`, or to
 `/output/entry.png` when the variable is not set.
 
-## Sources
-
-See `NOTES.md` for the news sources and publication dates behind every
-story on the page.
-
 <sub>Entered on [make.fun](https://make.fun/?ref=f1prcb7t&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
